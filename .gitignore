@@ -1,0 +1,35 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+
+# Ignore build/ and dist/ if using PyInstaller or similar
+build/
+dist/
+*.spec
+
+# Ignore Jupyter checkpoints (if you use notebooks)
+.ipynb_checkpoints/
+
+# Ignore large data files (optional – only if you don’t want to upload datasets)
+*.csv
+*.xlsx
+*.db
+
+# Ignore node_modules if project has frontend
+node_modules/
+

@@ -1,0 +1,28 @@
+{
+  "name": "MediTranslate Pro - Healthcare Translation Platform",
+  "short_name": "MediTranslate",
+  "description": "Professional healthcare translation platform with AI-powered real-time translation",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "32x32",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["medical", "productivity", "education"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false,
+  "related_applications": [],
+  "features": [
+    "Cross Platform",
+    "fast",
+    "simple"
+  ]
+} 
